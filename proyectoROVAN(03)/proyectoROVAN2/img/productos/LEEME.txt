@@ -1,0 +1,21 @@
+CARPETA DE FOTOS DE PRODUCTOS
+=============================
+
+Guarda aquí las fotos con el nombre:  CODIGO-color.jpg
+
+Ejemplos:
+  PRE-01-negro.jpg       (foto principal)
+  PRE-01-negro-2.jpg     (2.ª foto, opcional)
+  PRE-01-negro-3.jpg     (3.ª foto, opcional)
+  PRE-01-crema.jpg       (mismo producto, otro color)
+  CAL-02-blanco.jpg
+  ACC-03-grafito.jpg
+  ABR-05-camel.jpg
+
+Códigos:  PRE-01..15  CAL-01..15  ACC-01..15  ABR-01..15
+Colores:  negro, blanco, crema, beige, arena, camel, tierra, chocolate,
+          oliva, bosque, gris, grafito, marino, denim, burdeos, terracota
+          (cada producto usa solo los colores listados en js/data.js)
+
+Formato recomendado: vertical 3:4 (por ejemplo 900 x 1200 px).
+Si una foto no existe, la tienda muestra una ilustración temporal.
