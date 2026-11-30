@@ -22,7 +22,7 @@ public class User {
 
     @Column(nullable = false, length = 20)
     private String role = "cliente";
-
+    
     @Column(length = 100)
     private String name;
 

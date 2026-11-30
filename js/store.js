@@ -294,7 +294,7 @@ function toggleWish(id) {
 /* ======================== USUARIOS / SESIÓN (DEMO) ===========================
    ⚠ En una tienda real las cuentas y contraseñas se guardan en un servidor
    con cifrado. Aquí se guardan en tu navegador solo para aprender el flujo. */
-const API_URL = 'http://localhost:8086/api';
+const API_URL = 'https://rovan-style.onrender.com';
 
 const getAuth = () => DB.read('auth', null);
 const setAuth = authData => {
