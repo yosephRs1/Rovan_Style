@@ -90,6 +90,13 @@ function viewLogin() {
       <p class="form-error" data-error></p>
       <button class="btn btn--dark btn--block btn--lg" type="submit">CONTINUAR</button>
       <a class="btn btn--outline btn--block btn--lg" href="#/">ATRÁS</a>
+      <div class="admin-demo-box">
+  <p class="admin-demo-title">Cuentas de admin de prueba:</p>
+  <ul class="admin-demo-list">
+    <li><strong>admin1@rovanstyle.com</strong> / <code>admin1</code></li>
+    <li><strong>admin2@rovanstyle.com</strong> / <code>admin2</code></li>
+  </ul>
+</div>
     </form>
 
     <div class="auth__or"><span>o</span></div>
@@ -97,6 +104,7 @@ function viewLogin() {
     ${secureNote()}
     <p class="auth__alt">¿Aún no tienes cuenta? <a href="#/registro/1">Hazte ROVAN Member</a></p>
   `, 'LOGIN');
+  
 }
 
 async function handleLogin(form) {
