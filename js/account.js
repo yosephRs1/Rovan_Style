@@ -434,7 +434,7 @@ function viewAccount() {
 }
 /* ==========================================================================
    POPUP DE BIENVENIDA Y GMAIL
-   ========================================================================== */
+   ========================================================================= */
 function handleWelcome(form) {
   clearErrors(form);
   const name = form.elements.name.value.trim();

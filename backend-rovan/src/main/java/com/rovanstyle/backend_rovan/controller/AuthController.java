@@ -23,19 +23,19 @@ public class AuthController {
         this.passwordEncoder = passwordEncoder;
     }
 
-    private Map<String, Object> safeUser(User u) {
-        return Map.of(
-            "id", u.getId(),
-            "email", u.getEmail(),
-            "viaGmail", u.isViaGmail(),
-            "role", u.getRole(),
-            "name", u.getName(),
-            "last", u.getLastName(),
-            "birth", u.getBirthDate() != null ? u.getBirthDate().toString() : "",
-            "phone", u.getPhone() != null ? u.getPhone() : "",
-            "city", u.getCity() != null ? u.getCity() : "",
-            "promo", u.isPromo()
-        );
+   private Map<String, Object> safeUser(User u) {
+        Map<String, Object> map = new java.util.LinkedHashMap<>();
+        map.put("id", u.getId());
+        map.put("email", u.getEmail() != null ? u.getEmail() : "");
+        map.put("viaGmail", u.isViaGmail());
+        map.put("role", u.getRole() != null ? u.getRole() : "cliente");
+        map.put("name", u.getName() != null ? u.getName() : "");
+        map.put("last", u.getLastName() != null ? u.getLastName() : "");
+        map.put("birth", u.getBirthDate() != null ? u.getBirthDate().toString() : "");
+        map.put("phone", u.getPhone() != null ? u.getPhone() : "");
+        map.put("city", u.getCity() != null ? u.getCity() : "");
+        map.put("promo", u.isPromo());
+        return map;
     }
 
     @PostMapping("/register")
