@@ -23,10 +23,10 @@ public class User {
     @Column(nullable = false, length = 20)
     private String role = "cliente";
 
-    @Column(nullable = false, length = 100)
+    @Column(length = 100)
     private String name;
 
-    @Column(name = "last_name", nullable = false, length = 100)
+    @Column(name = "last_name", length = 100)
     private String lastName;
 
     @Column(name = "birth_date")
@@ -36,7 +36,7 @@ public class User {
     private String phone;
 
     @Column(length = 100)
-    private String city;
+    private String city ;
 
     @Column(nullable = false)
     private boolean promo = true;

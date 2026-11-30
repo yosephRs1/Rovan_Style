@@ -1,5 +1,7 @@
-package main.java.com.rovanstyle.backend_rovan;
+package com.rovanstyle.backend_rovan;
 
+import com.rovanstyle.backend_rovan.model.User;
+import com.rovanstyle.backend_rovan.repository.UserRepository;
 import org.springframework.boot.CommandLineRunner;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
@@ -44,8 +46,6 @@ public class AdminSeeder {
         admin.setViaGmail(false);
         admin.setRole("admin");
         admin.setPromo(false);
-        admin.setWelcomeUsed(false);
-
         userRepository.save(admin);
     }
 }
